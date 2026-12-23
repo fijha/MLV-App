@@ -490,6 +490,8 @@ DISTFILES += \
     MLVAPP.ico \
     mlvapp.desktop
 
+DEFINES += APPNAME=\\\"MLV\\ App\\\"
+
 #Application version
 VERSION_MAJOR = 1
 VERSION_MINOR = 16
